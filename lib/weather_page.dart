@@ -1,7 +1,9 @@
+import 'package:auto_route/annotations.dart';
 import 'package:flutter/material.dart';
 import 'package:dz_my_aplication/weather/bloc/weather_bloc.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:dz_my_aplication/weather/weather_params.dart';
+@RoutePage()
 class WeatherPage extends StatefulWidget{
   const WeatherPage({super.key,required this.weatherParams});
 final WeatherParams weatherParams;
