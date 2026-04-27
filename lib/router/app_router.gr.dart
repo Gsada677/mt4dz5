@@ -9,21 +9,22 @@
 // coverage:ignore-file
 
 // ignore_for_file: no_leading_underscores_for_library_prefixes
-import 'package:auto_route/auto_route.dart' as _i3;
+import 'package:auto_route/auto_route.dart' as _i4;
 import 'package:dz_my_aplication/ui/search_citys/search_citys.dart' as _i1;
-import 'package:dz_my_aplication/weather/weather_params.dart' as _i5;
-import 'package:dz_my_aplication/weather_page.dart' as _i2;
-import 'package:flutter/material.dart' as _i4;
+import 'package:dz_my_aplication/ui/settings/settings_page.dart' as _i2;
+import 'package:dz_my_aplication/weather/weather_params.dart' as _i6;
+import 'package:dz_my_aplication/weather_page.dart' as _i3;
+import 'package:flutter/material.dart' as _i5;
 
 /// generated route for
 /// [_i1.SearchCityPage]
-class SearchCityRoute extends _i3.PageRouteInfo<void> {
-  const SearchCityRoute({List<_i3.PageRouteInfo>? children})
-    : super(SearchCityRoute.name, initialChildren: children);
+class SearchCityRoute extends _i4.PageRouteInfo<void> {
+  const SearchCityRoute({List<_i4.PageRouteInfo>? children})
+      : super(SearchCityRoute.name, initialChildren: children);
 
   static const String name = 'SearchCityRoute';
 
-  static _i3.PageInfo page = _i3.PageInfo(
+  static _i4.PageInfo page = _i4.PageInfo(
     name,
     builder: (data) {
       return const _i1.SearchCityPage();
@@ -32,25 +33,41 @@ class SearchCityRoute extends _i3.PageRouteInfo<void> {
 }
 
 /// generated route for
-/// [_i2.WeatherPage]
-class WeatherRoute extends _i3.PageRouteInfo<WeatherRouteArgs> {
+/// [_i2.SettingsPage]
+class SettingsRoute extends _i4.PageRouteInfo<void> {
+  const SettingsRoute({List<_i4.PageRouteInfo>? children})
+      : super(SettingsRoute.name, initialChildren: children);
+
+  static const String name = 'SettingsRoute';
+
+  static _i4.PageInfo page = _i4.PageInfo(
+    name,
+    builder: (data) {
+      return const _i2.SettingsPage();
+    },
+  );
+}
+
+/// generated route for
+/// [_i3.WeatherPage]
+class WeatherRoute extends _i4.PageRouteInfo<WeatherRouteArgs> {
   WeatherRoute({
-    _i4.Key? key,
-    required _i5.WeatherParams weatherParams,
-    List<_i3.PageRouteInfo>? children,
+    _i5.Key? key,
+    required _i6.WeatherParams weatherParams,
+    List<_i4.PageRouteInfo>? children,
   }) : super(
-         WeatherRoute.name,
-         args: WeatherRouteArgs(key: key, weatherParams: weatherParams),
-         initialChildren: children,
-       );
+    WeatherRoute.name,
+    args: WeatherRouteArgs(key: key, weatherParams: weatherParams),
+    initialChildren: children,
+  );
 
   static const String name = 'WeatherRoute';
 
-  static _i3.PageInfo page = _i3.PageInfo(
+  static _i4.PageInfo page = _i4.PageInfo(
     name,
     builder: (data) {
       final args = data.argsAs<WeatherRouteArgs>();
-      return _i2.WeatherPage(key: args.key, weatherParams: args.weatherParams);
+      return _i3.WeatherPage(key: args.key, weatherParams: args.weatherParams);
     },
   );
 }
@@ -58,9 +75,9 @@ class WeatherRoute extends _i3.PageRouteInfo<WeatherRouteArgs> {
 class WeatherRouteArgs {
   const WeatherRouteArgs({this.key, required this.weatherParams});
 
-  final _i4.Key? key;
+  final _i5.Key? key;
 
-  final _i5.WeatherParams weatherParams;
+  final _i6.WeatherParams weatherParams;
 
   @override
   String toString() {

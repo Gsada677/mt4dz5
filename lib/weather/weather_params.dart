@@ -11,8 +11,8 @@ class WeatherParams {
 
   Map<String, dynamic> toJson() {
     return {
-      "latitude": latitude,
-      "longitude": longitude,
+      "lat": latitude,
+      "lon": longitude,
       "current_weather": currentWeather,
     };
   }
